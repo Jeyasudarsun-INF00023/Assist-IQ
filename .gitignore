@@ -1,0 +1,38 @@
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# Virtual Env
+venv/
+backend/venv/
+
+# Environment
+# .env
+
+# Node
+node_modules/
+frontend/node_modules/
+
+# Build
+build/
+dist/
+frontend/dist/
+
+# Cache
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+chat_history.json
+
+# IDE
+.vscode/
+.idea/
